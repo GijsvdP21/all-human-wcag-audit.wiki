@@ -1,1 +1,16 @@
 # Handmatige test
+![image](https://user-images.githubusercontent.com/112858394/199002188-b95d7fe5-3931-4790-aac9-7e91295a542b.png)
+
+## Keyboard navigatie
+Ik heb geprobeerd om met tab door de pagina te gaan. Dat gaat in de header goed, want daar wordt alles duidelijk uitgelicht. Wanneer je in de main terechtkomt raak ik soms kwijt waar ik ben en wordt het dus een stuk onduidelijker. Als ik iets heb geselecteerd kan ik er op drukken met enter, dus dat werkt goed. Als ik op spatie druk scrolt de pagina een stuk naar beneden.
+
+## Screenreader
+
+
+## Interactive Elements
+![image](https://user-images.githubusercontent.com/112858394/199016310-660325e3-7ff3-4a67-a9f7-88a561565406.png)
+In de navigatie klapt er een sub navigatie uit wanneer je over 1 van de koppen heen gaat met de muis. Dit is erg duidelijk, alleen is het kleurcontrast van die sub navigatie niet goed, want ze gebruiken steeds zwart op grijs. Als je over de top 5 nieuws artikelen heen gaat worden de woorden groen i.p.v. zwart. Hierdoor zie je wel dat je erover heen gaat, maar de tekst word minder goed leesbaar omdat het contrast niet groot genoeg is. Als je over de grotere nieuwsblokken heen gaat word alleen de foto iets groter, maar dat verschil ziet een slechtziende niet, dus dat is niet goed genoeg.
+
+
+## Headings and landmarks
+
