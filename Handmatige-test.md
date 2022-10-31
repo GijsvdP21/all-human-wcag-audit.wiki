@@ -16,5 +16,5 @@ In de navigatie klapt er een sub navigatie uit wanneer je over 1 van de koppen h
 
 ## Headings and landmarks
 ![image](https://user-images.githubusercontent.com/112858394/199020742-a4e2a246-d13b-46ff-b057-ebc63f72a425.png)
-De headings zijn totaal niet op orde. Het begint al slecht, omdat er geen h1 aanwezig is0, maar daarna krijg je h2 en dan h6, wat heel slecht is. vervolgens krijg je alleen nog maar h2, en een h3, maar ook die staat op de verkeerde plaats.  
+De headings zijn totaal niet op orde. Het begint al slecht, omdat er geen h1 aanwezig is, maar daarna krijg je h2 en dan h6, wat heel slecht is. vervolgens krijg je alleen nog maar h2, en een h3, maar ook die staat op de verkeerde plaats.  
 
