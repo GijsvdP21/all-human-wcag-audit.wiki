@@ -5,6 +5,8 @@
 Ik heb geprobeerd om met tab door de pagina te gaan. Dat gaat in de header goed, want daar wordt alles duidelijk uitgelicht. Wanneer je in de main terechtkomt raak ik soms kwijt waar ik ben en wordt het dus een stuk onduidelijker. Als ik iets heb geselecteerd kan ik er op drukken met enter, dus dat werkt goed. Als ik op spatie druk scrolt de pagina een stuk naar beneden.
 
 ## Screenreader
+De screenreader noemt vaak het element op, omdat ze op veel plekken vergeten alt attributen te zetten. Deze site is dus niet goed beschikbaar voor een screenreader. Ook bij links, krijg je niet te horen wat voor links het zijn, alleen maar dat er een link staat. Wanneer je over navigatie heen gaat weet je ook niet dat die uitklapt. hetzelfde als je met tab navigeert klapt de sub navigatie helemaal niet open. Deze website is dus niet goed toegankelijk voor een screenreader.
+
 
 
 ## Interactive Elements
@@ -13,4 +15,5 @@ In de navigatie klapt er een sub navigatie uit wanneer je over 1 van de koppen h
 
 
 ## Headings and landmarks
+De headings zijn totaal niet op orde. Het begint goed met een h1, maar daarna krijg je h2 dan h6, wat slecht is. vervolgens krijg je alleen nog maar h2, en een h3, maar ook die staat op de verkeerde plaats.  
 
