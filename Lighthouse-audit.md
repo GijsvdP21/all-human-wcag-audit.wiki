@@ -8,6 +8,8 @@ De site van hockey.nl is niet goed toegankelijk met een score van 55.
 
 ### Names and Labels
 
+![image](https://user-images.githubusercontent.com/112858394/198992808-68b94598-3c64-453c-8199-ae836af2b139.png)
+
 The knoppen hebben geen toegankelijke namen. Om dit op te lossen moet je de knoppen wel een toegankelijke naam geven in de alt, zodat een screen reader ook begrijpt wat de knop doet.
 
 De foto's hebben geen alt attribuut. om de website toegankelijker te maken, moeten ze de lat attribuut toevoegen bij foto's zodat een screenreader de foto's ook begrijpt.
