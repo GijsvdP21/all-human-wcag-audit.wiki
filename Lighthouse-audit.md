@@ -15,3 +15,9 @@ The knoppen hebben geen toegankelijke namen. Om dit op te lossen moet je de knop
 De foto's hebben geen alt attribuut. om de website toegankelijker te maken, moeten ze de lat attribuut toevoegen bij foto's zodat een screenreader de foto's ook begrijpt.
 
 De links hebben geen waarneembare naam. dit zijn mogelijkheden om de semantiek van de besturingselementen te verbeteren. Dit kan de ervaring voor beperkte gebruikers, zoals de mensen die gebruik maken van een schermlezer, verbeteren.
+
+### Best practices
+
+![image](https://user-images.githubusercontent.com/112858394/198993347-db9815e8-e1ec-4b00-85db-fc061ab4df88.png)
+
+Ze hebben inzoomen uitgezet. Dit is is problematisch voor slechtziende gebruikers die afhankelijk zijn van schermvergroting om de inhoud van een webpagina goed te kunnen zien. Om dit op te lossen moet je de [user-scalable="no"] op yes zetten.
